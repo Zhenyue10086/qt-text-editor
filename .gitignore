@@ -7,3 +7,8 @@ ui_*.h
 *.o
 *.exe
 *.log
+
+# SQLite 数据库文件（首次运行自动生成）
+*.db
+*.db-wal
+*.db-shm
