@@ -55,8 +55,9 @@ hospital.exe --db D:/data/hospital.db
 
 ## 运行截图
 
-`screenshots/` 目录按操作顺序保存了 18 张运行截图（登录、异常、增删改查、外键约束、
-数据库连接失败等），`docs/er_diagram.png` 为数据库 ER 图。
+`screenshots/` 目录按操作顺序保存了运行截图（登录、异常、增删改查、外键约束、
+数据库连接失败、Git 日志与数据库核对等），`docs/er_diagram.png` 为数据库 ER 图，
+`docs/实验三录屏操作指南.md` 为测试视频的录制脚本与操作步骤。
 
 ## 测试账号
 
